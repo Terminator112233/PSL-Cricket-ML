@@ -1,0 +1,21 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Local secrets and environment files
+.env
+.streamlit/secrets.toml
+
+# Operating-system / editor files
+.DS_Store
+Thumbs.db
+.vscode/
