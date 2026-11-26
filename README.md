@@ -307,6 +307,7 @@ Graph saving uses a save-once rule: if a graph already exists, a later training 
 
 ## Academic context
 
-**Course:** Machine Learning Fundamentals  
-**Project:** Assignment 03 — Comparative Analysis  
-**Domain:** Pakistan Super League (PSL) T20 cricket
+**Course:** Machine Learning Fundamentals (BS Artificial Intelligence)   
+**Submitted to:** Ma'am Sania Umer  
+**Developed by:** Muhammad Abdullah, Tehseen Akhter, Muhammad Hassan, Usman Nawaz  
+**Institution:** Department of Artificial Intelligence, Semester 5
